@@ -34,7 +34,7 @@
     "@types/node": "^26.6.6",
     "bench-node": "^0.15.0",
     "oxlint": "^1.50.0",
-    "type-fest": "^5.10.0"
+    "type-fest": "^6.0.3"
   },
   "optionalDependencies": {
     "typescript": "^5.9.3"
