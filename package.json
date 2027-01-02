@@ -12,6 +12,15 @@
     "node.js",
     "plugin"
   ],
+  "devEngines": {
+    "packageManager": {
+      "name": "npm"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "26"
+    }
+  },
   "scripts": {
     "bench": "node --no-warnings ./test/run-benchs.mjs",
     "lint": "oxlint --config .oxlintrc.json",
