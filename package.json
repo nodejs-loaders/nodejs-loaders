@@ -36,6 +36,6 @@
     "oxlint": "^1.50.0"
   },
   "optionalDependencies": {
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   }
 }
